@@ -2,7 +2,7 @@
 
 Playerr is a vinyl-inspired, always-on-top music player for Windows. It turns the current track’s artwork into a spinning record and uses a color from the cover to light the player.
 
-I built it to make listening while working feel more personal and convenient. Once music is playing, the controls stay within reach so you can pause, skip, or seek without switching back to Spotify, YouTube, or another media player.
+I built it to make listening while working feel more personal and aesthetic. Once music is playing, the controls stay within reach so you can pause, skip, or seek without switching back to Spotify, YouTube, or another media player.
 
 ## Demo
 
